@@ -1383,9 +1383,25 @@
    "seq": 0,
    "start": "2027-01-05T10:15:00+02:00",
    "subj": "Fizika 2"
+  },
+  "1858863-123960": {
+   "end": "2027-01-04T09:50:00+02:00",
+   "h": "9cc96e624aff1a6c",
+   "room": "Zunda krastmala 8 - 302",
+   "seq": 0,
+   "start": "2027-01-04T08:15:00+02:00",
+   "subj": "Programmēšanas valodas"
+  },
+  "1858866-123963": {
+   "end": "2027-01-18T09:50:00+02:00",
+   "h": "05e0d8de8b40426d",
+   "room": "Zunda krastmala 8 - 302",
+   "seq": 0,
+   "start": "2027-01-18T08:15:00+02:00",
+   "subj": "Programmēšanas valodas"
   }
  },
  "include_hash": "1766b053bca410fb",
- "updated": "2026-11-30T22:32:00Z",
+ "updated": "2026-12-07T21:51:44Z",
  "version": 1
 }
