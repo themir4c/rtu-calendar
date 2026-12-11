@@ -4,6 +4,10 @@ Every room move, time shift, addition and cancellation RTU has made since
 this calendar started syncing. Newest first.
 
 <!--log-->
+## 2026-12-11 20:50 UTC
+
+- `- 2026-12-11 12:30  Operētājsistēmas`
+
 ## 2026-12-11 03:25 UTC
 
 - `- 2026-12-15 10:15  Fizika 2`
